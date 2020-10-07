@@ -12,4 +12,4 @@
 * Upload the source release to PyPi: `python -m twine upload --repository pypi dist/graphcat-X.Y.Z.tar.gz`
 * Bump `graphcat.__version__` to a new development version number "X.Y.Z-dev".
 * Remove any features that were deprecated in the new release.
-* Post details to gitter.
+* Post details to https://graphcat.zulipchat.com.
