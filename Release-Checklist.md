@@ -3,7 +3,7 @@
 * Run `python regression.py` to ensure all tests pass.
 * Run `cd docs; make clean; make html` to ensure all documentation is up-to-date.
 * Update the classifiers and description in `setup.py`.
-* Commit the release changes with commit message "Graphcat version X.Y.Z".
+* Commit the release changes with commit message Graphcat version X.Y.Z.
 * Push the release commit.
 * Tag the release commit with `git tag -a vX.Y.Z -m "Graphcat version X.Y.Z"`
 * Push the release tag with `git push origin vX.Y.Z`
