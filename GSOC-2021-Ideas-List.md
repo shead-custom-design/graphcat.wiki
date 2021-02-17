@@ -12,7 +12,7 @@ Prerequisites: you’ll need to know Python, Graphcat, and your chosen domain we
 
 Deliverables: you’ll need to publicly host your work so that we can link to it as an example of how to use Graphcat.  You’ll also need to writeup a tutorial on how your integration works, which we will incorporate into the Graphcat documentation and website.
 
-Difficulty: low, because your focus will be on your chosen domain, and your code won’t require peer review or integration into our testing.
+Difficulty: low, because your focus will be on your chosen domain.
 
 Mentors: Tim, Andy, Gabe.
 
@@ -24,7 +24,7 @@ Prerequisites: you’ll need to know Python, Graphcat, and your chosen domains w
 
 Deliverables: you’ll need to publicly host your work so that we can link to it as an example of how to use Graphcat.  You’ll also need to writeup a tutorial on how your integration works, which we will incorporate into the Graphcat documentation and website.
 
-Difficulty: medium, because your focus will be split across multiple domains, but your code won’t require peer review or integration into our testing.
+Difficulty: medium, because your focus will be split across multiple domains.
 
 Mentors: Tim, Andy, Gabe.
 
@@ -36,7 +36,7 @@ Prerequisites: you’ll need to know Python, Graphcat, and your chosen domain.  
 
 Deliverables: you’ll need to publicly host your work so that we can link to it as an example of how to use Graphcat.  You’ll also need to writeup a tutorial on how your integration works, which we will incorporate into the Graphcat documentation and website.
 
-Difficulty: medium, because parallel processing is hard, but your code won’t require peer review or integration into our testing.
+Difficulty: medium, because your focus will be on the domain of your choice, but making parallel processing work correctly is nontrivial.
 
 Mentors: Tim, Andy.
 
@@ -44,7 +44,7 @@ Mentors: Tim, Andy.
 
 Description: As a relatively new project, some of Graphcat’s functionality is a little thin.  This is your opportunity to make contributions directly to the codebase.  Debugging computational graphs can be somewhat tricky, which is why logging and visualization are two areas where we’re open to proposals, but any area where you think functionality could be expanded is fair game.
 
-Prerequisites: you’ll need to have excellent Python skills, demonstrate that you understand Graphcat at a deep level, and show that you can design an API that others will want to use.  You’ll need to know how to use git, branches, and gitlab.com to submit pull requests.
+Prerequisites: you’ll need to have excellent Python skills, demonstrate that you understand Graphcat at a deep level, and show that you can design an API that others will want to use.  You’ll need to know how to use git, GitHub, branches, and pull requests.
 
 Deliverables: fully documented code, regression tests, and an entry in our user guide.
 
@@ -56,7 +56,7 @@ Mentors: Tim.
 
 Description: You’re choosing this scenario because you already know computational graphs like the back of your hand, and the static, dynamic, and streaming graphs we already provide just aren’t enough.  You’ll be contributing code to the heart of Graphcat, in the form of a new implementation of the `Graph` interface.
 
-Prerequisites: you’ll need to have excellent Python skills, demonstrate that you understand Graphcat at a deep level, have a concrete proposal for a new graph type, and show that you can design an API that others will want to use.    You’ll need to know how to use git, branches, and gitlab.com to submit pull requests.
+Prerequisites: you’ll need to have excellent Python skills, demonstrate that you understand Graphcat at a deep level, have a concrete proposal for a new graph type, and show that you can design an API that others will want to use.    You’ll need to know how to use git, GitHub, branches, and pull requests.
 
 Deliverables: fully documented code, regression tests, and an entry in our user guide.
 
