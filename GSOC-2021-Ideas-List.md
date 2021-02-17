@@ -44,7 +44,7 @@ Mentors: Tim, Andy.
 
 Description: As a relatively new project, some of Graphcat’s functionality is a little thin.  This is your opportunity to make contributions directly to the codebase.  Debugging computational graphs can be somewhat tricky, which is why logging and visualization are two areas where we’re open to proposals, but any area where you think functionality could be expanded is fair game.
 
-Prerequisites: you’ll need to have excellent Python skills, demonstrate that you understand Graphcat at a deep level, and show that you can design an API that others will want to use.
+Prerequisites: you’ll need to have excellent Python skills, demonstrate that you understand Graphcat at a deep level, and show that you can design an API that others will want to use.  You’ll need to know how to use git, branches, and gitlab.com to submit pull requests.
 
 Deliverables: fully documented code, regression tests, and an entry in our user guide.
 
@@ -56,7 +56,7 @@ Mentors: Tim.
 
 Description: You’re choosing this scenario because you already know computational graphs like the back of your hand, and the static, dynamic, and streaming graphs we already provide just aren’t enough.  You’ll be contributing code to the heart of Graphcat, in the form of a new implementation of the `Graph` interface.
 
-Prerequisites: you’ll need to have excellent Python skills, demonstrate that you understand Graphcat at a deep level, have a concrete proposal for a new graph type, and show that you can design an API that others will want to use.
+Prerequisites: you’ll need to have excellent Python skills, demonstrate that you understand Graphcat at a deep level, have a concrete proposal for a new graph type, and show that you can design an API that others will want to use.    You’ll need to know how to use git, branches, and gitlab.com to submit pull requests.
 
 Deliverables: fully documented code, regression tests, and an entry in our user guide.
 
