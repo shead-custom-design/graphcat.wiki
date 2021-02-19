@@ -6,7 +6,7 @@ For details on participating in GSOC, see the [Student Guide](https://google.git
 
 ### Idea 1 - Integrate Graphcat with a domain of your choosing
 
-Description: this is the job that Graphcat is designed for.  In this scenario, you pick a domain that’s of interest to you (text processing, machine learning, signal processing, physics solvers, autonomous robots, **whatever**), and decompose that domain into a set of data structures and tasks that can be used with Graphcat.  Ideally, you want to create a set of tasks that can be flexibly combined using Graphcat’s computational graphs to solve lots of different problems for end-users.
+Description: this is the job that Graphcat is designed for.  In this scenario, you pick a domain that’s of interest to you (text processing, machine learning, signal processing, physics solvers, autonomous robots, you-name-it), and decompose that domain into a set of data structures and tasks that can be used with Graphcat.  Ideally, you want to create a set of tasks that can be flexibly combined using Graphcat’s computational graphs to solve lots of different problems for end-users.
 
 Prerequisites: you’ll need to know Python, Graphcat, and your chosen domain well enough to decompose it into a set of Graphcat-compatible data structures and tasks.
 
