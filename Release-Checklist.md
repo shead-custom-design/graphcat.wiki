@@ -1,1 +1,1 @@
-`$ release-checklist shead-custom-design/graphcat graphcat Graphcat <rel-version> <dev-version> --dry-run`
+`$ release-checklist Graphcat shead-custom-design/graphcat graphcat <rel-version> <next-version>`
